@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Ropa</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #e8e5e0;
+      font-family: 'Helvetica Neue', sans-serif;
+      color: #333;
+    }
+
+    /* Sección principal */
+    .hero {
+      background-color: #dcd9d4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 80vh;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero .content {
+      position: absolute;
+      color: white;
+      font-weight: bold;
+      font-size: 2rem;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+
+    .hero .image {
+      width: 100%;
+      height: 100%;
+      background-color: #bcb8b1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: white;
+      letter-spacing: 1px;
+    }
+
+    /* Sección información */
+    .info-section {
+      background-color: #f4f3ef;
+      padding: 60px 0;
+    }
+
+    .info-section h2 {
+      font-weight: bold;
+      color: #999;
+      margin-bottom: 30px;
+    }
+
+    .info-section .producto {
+      background-color: white;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .info-section .producto .imagen {
+      background-color: #ccc;
+      height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .info-section button {
+      border: none;
+      background-color: #aaa;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 5px;
+    }
+
+    /* Sección contacto */
+    .contacto {
+      background-color: #b0aca7;
+      color: white;
+      padding: 100px 0;
+      text-align: center;
+    }
+
+    .contacto h2 {
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .contacto p {
+      color: #f2f2f2;
+      margin-bottom: 30px;
+    }
+
+    .contacto button {
+      background-color: white;
+      color: #444;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Sección principal -->
+  <section class="hero">
+    <img src="fondo_1.jpg" alt="Camiseta 1" class="img-fluid rounded">
+    <div class="content">
+      TU ROPA FAVORITA A<br>UN PRECIO DE LOCURA
+    </div>
+  </section>
+
+  <!-- Información de la ropa -->
+  <section class="info-section text-center">
+    <div class="container">
+      <h2>INFORMACIÓN DE LA ROPA</h2>
+      <p>Prendas únicas</p>
+      <button>Mostrar todo</button>
+
+      <div class="row mt-5 g-4 justify-content-center">
+        <div class="col-10 col-sm-6 col-md-3 producto">
+          <img src="vida_hermosa.jpg" alt="Camiseta 1" class="img-fluid rounded">
+
+          <p>LA VIDA ES HERMOSA</p>
+        </div>
+        <div class="col-10 col-sm-6 col-md-3 producto">
+          <img src="gana.jpg" alt="Camiseta 1" class="img-fluid rounded">
+
+          <p>EL AMOR GANA</p>
+        </div>
+        <div class="col-10 col-sm-6 col-md-3 producto">
+          <img src="cafe.jpg" alt="Camiseta 1" class="img-fluid rounded">
+
+          <p>MERENGUE CAFÉ</p>
+        </div>
+        <div class="col-10 col-sm-6 col-md-3 producto">
+          <img src="floral.jpg" alt="Camiseta 1" class="img-fluid rounded">
+
+          <p>FLORALITY</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="contacto">
+    <div class="container">
+      <h2>QUEREMOS CONOCERTE.</h2>
+      <p>Puedes contactarnos para conocer nuestras nuevas prendas, promociones y más.</p>
+      <button>Enviar un mensaje</button>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
